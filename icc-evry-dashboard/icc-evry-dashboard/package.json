@@ -1,0 +1,11 @@
+{
+  "name": "icc-evry-dashboard",
+  "version": "1.0.0",
+  "description": "Tableau de bord ICC Evry-Courcouronnes — Suivi des activités 2026",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public -l 3000",
+    "build": "echo 'Static site — nothing to build'",
+    "start": "npx serve public"
+  }
+}
